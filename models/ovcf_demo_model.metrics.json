@@ -1,0 +1,11 @@
+{
+  "model_version": "ovcf-demo-logreg-v1",
+  "trained_at": "2026-05-27T15:35:44",
+  "metrics": {
+    "cv_auc": 0.9600290697674418,
+    "cv_accuracy": 0.8666666666666667,
+    "n_samples": 75,
+    "n_features": 289,
+    "selected_features": 37
+  }
+}
